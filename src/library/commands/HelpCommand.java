@@ -21,7 +21,7 @@ public class HelpCommand implements Command {
                 "books all                      shows all books\n" +
                 "books view                     shows all books\n" +
                 "books info <id>                shows book details\n" +
-                "books find <criteria> <term>  finds books by title, author, or tag\n" +
+                "books find <criteria> <term>  finds books by title, author, or keyword\n" +
                 "books sort <criteria> [asc|desc]  sorts books by title, author, year, or rating\n" +
                 "books add                      adds a new book (admin only)\n" +
                 "books remove <id>              removes a book (admin only)\n" +

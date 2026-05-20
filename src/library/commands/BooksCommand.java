@@ -76,7 +76,7 @@ public class BooksCommand implements Command {
                 boolean match = false;
                 if (criterion.equals("title") && b.getTitle().toLowerCase().contains(searchString)) match = true;
                 else if (criterion.equals("author") && b.getAuthor().toLowerCase().contains(searchString)) match = true;
-                else if (criterion.equals("tag") && b.getKeywords().toString().toLowerCase().contains(searchString)) match = true;
+                else if (criterion.equals("keyword") && b.getKeywords().toString().toLowerCase().contains(searchString)) match = true;
                 if (match) result.append(b.getTitle()).append(", ").append(b.getAuthor()).append(", ").append(b.getId()).append("\n");
             }
             return result.length() == 0 ? "No matches." : result.toString().trim();
